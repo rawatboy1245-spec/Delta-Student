@@ -1,2 +1,2 @@
 # Delta-Student
-My study work__
+My study work___
